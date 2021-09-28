@@ -1,1 +1,1 @@
-Welcome to the aleo-setup wiki!
+Welcome to the aleo-setup wiki! Here you will find additional documentation explaining the importance of the setup ceremony in the context of Aleo, and other resources for understanding the design of the system. 
